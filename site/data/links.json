@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T12:15:28Z",
+ "generatedAt": "2026-11-28T15:11:06Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -414,25 +414,6 @@
     "src": "media/b4827f1403446a1b.jpg",
     "w": 1000,
     "h": 715
-   }
-  },
-  {
-   "id": "0806bf28a23f",
-   "url": "https://www.trlibrary.com/tr/early-life/day-in-the-life",
-   "host": "trlibrary.com",
-   "headline": "A Day in the Life of Young Theodore: Inside the Life of an Extraordinary Boy",
-   "blurb": "Follow eleven-year-old Theodore Roosevelt through a single 1870 day, waking before dawn in his family's Manhattan townhouse to keep his own ambitious…",
-   "publishAt": "2026-11-04T13:00:00Z",
-   "latestAt": "2026-11-04T13:00:00Z",
-   "channels": [
-    "FACEBOOKPAGE",
-    "LINKEDINCOMPANY",
-    "TWITTER"
-   ],
-   "thumb": {
-    "src": "media/a75a79248836a9c7.jpg",
-    "w": 836,
-    "h": 1000
    }
   }
  ]
