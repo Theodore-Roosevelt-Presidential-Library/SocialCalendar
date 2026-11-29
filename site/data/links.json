@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T12:15:22Z",
+ "generatedAt": "2026-11-29T15:10:23Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -414,25 +414,6 @@
     "src": "media/5717e6e2b8023651.jpg",
     "w": 1000,
     "h": 1000
-   }
-  },
-  {
-   "id": "9db63f97b044",
-   "url": "https://www.trlibrary.com/tr/homes-and-places/white-house",
-   "host": "trlibrary.com",
-   "headline": "The Roosevelt White House: Renovation, Power, and Family Chaos",
-   "blurb": "In 1902 Roosevelt hired McKim, Mead & White to modernize the White House and build the West Wing, all amid a house full of romping children.",
-   "publishAt": "2026-11-05T13:00:00Z",
-   "latestAt": "2026-11-05T13:00:00Z",
-   "channels": [
-    "LINKEDINCOMPANY",
-    "FACEBOOKPAGE",
-    "TWITTER"
-   ],
-   "thumb": {
-    "src": "media/b4827f1403446a1b.jpg",
-    "w": 1000,
-    "h": 715
    }
   }
  ]
