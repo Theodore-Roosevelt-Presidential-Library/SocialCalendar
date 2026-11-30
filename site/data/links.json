@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:16:31Z",
+ "generatedAt": "2026-11-30T21:12:21Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -418,25 +418,6 @@
     "src": "media/66f0ded1f5be972d.jpg",
     "w": 801,
     "h": 1000
-   }
-  },
-  {
-   "id": "a1e736d8071c",
-   "url": "https://www.trlibrary.com/tr/speeches/new-nationalism",
-   "host": "trlibrary.com",
-   "headline": "The New Nationalism (1910)",
-   "blurb": "Roosevelt's progressive manifesto, delivered August 31, 1910 at Osawatomie, Kansas, laying out a bolder vision of government serving the public good.",
-   "publishAt": "2026-11-09T13:00:00Z",
-   "latestAt": "2026-11-09T13:00:00Z",
-   "channels": [
-    "TWITTER",
-    "LINKEDINCOMPANY",
-    "FACEBOOKPAGE"
-   ],
-   "thumb": {
-    "src": "media/127cd809ac2db1c3.jpg",
-    "w": 1000,
-    "h": 686
    }
   }
  ]
