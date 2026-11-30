@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-11-30T00:33:50Z",
+ "generatedAt": "2026-11-30T03:17:15Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "9587e02f22eb",
+   "url": "https://www.trlibrary.com/tr/rise-to-power/san-juan-hill",
+   "host": "trlibrary.com",
+   "headline": "Battle of San Juan Hill: Roosevelt and the Rough Riders",
+   "blurb": "On July 1, 1898, Theodore Roosevelt led the Rough Riders up Kettle Hill on the San Juan Heights, the “crowded hour” that made him a national hero.",
+   "publishAt": "2026-12-01T13:00:00Z",
+   "latestAt": "2026-12-01T13:00:00Z",
+   "channels": [
+    "TWITTER",
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE"
+   ],
+   "thumb": {
+    "src": "media/d3824a1537168dc4.jpg",
+    "w": 865,
+    "h": 1000
+   }
+  },
   {
    "id": "ab50083443c3",
    "url": "https://www.trlibrary.com/tr/homes-and-places/pine-knot",
