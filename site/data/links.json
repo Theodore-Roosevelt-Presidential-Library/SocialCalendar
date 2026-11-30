@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T12:18:13Z",
+ "generatedAt": "2026-11-30T15:12:47Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -415,25 +415,6 @@
     "src": "media/127cd809ac2db1c3.jpg",
     "w": 1000,
     "h": 686
-   }
-  },
-  {
-   "id": "5d6e3379c8ff",
-   "url": "https://www.trlibrary.com/tr/rise-to-power/governor",
-   "host": "trlibrary.com",
-   "headline": "Governor of New York: The Stepping Stone to the Presidency (1899-1900)",
-   "blurb": "Riding fame from the Rough Riders and San Juan Hill, Theodore Roosevelt won the New York governorship in 1898, a key step toward the presidency.",
-   "publishAt": "2026-11-08T13:00:00Z",
-   "latestAt": "2026-11-08T13:00:00Z",
-   "channels": [
-    "TWITTER",
-    "FACEBOOKPAGE",
-    "LINKEDINCOMPANY"
-   ],
-   "thumb": {
-    "src": "media/3a30ebe0070a15ad.jpg",
-    "w": 1000,
-    "h": 664
    }
   }
  ]
