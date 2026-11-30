@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T15:12:47Z",
+ "generatedAt": "2026-11-30T18:16:31Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -23,6 +23,28 @@
     "src": "media/d3824a1537168dc4.jpg",
     "w": 865,
     "h": 1000
+   }
+  },
+  {
+   "id": "a844987aeeae",
+   "url": "https://mycnr.com/project/theodore-roosevelt-presidential-library-built-to-run-a-week-without-power/",
+   "host": "CNR Magazine",
+   "headline": "Theodore Roosevelt Presidential Library: Built to Run a Week Without Power - CNR Magazine",
+   "blurb": "By TIFFANIE REYNOLDS MEDORA, N.D.",
+   "publishAt": "2026-11-30T21:00:00Z",
+   "latestAt": "2026-11-30T21:00:00Z",
+   "channels": [
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE",
+    "TWITTER",
+    "BLUESKY",
+    "INSTAGRAMBUSINESS",
+    "THREADS"
+   ],
+   "thumb": {
+    "src": "media/1fcba89b581e3e0b.jpg",
+    "w": 1000,
+    "h": 563
    }
   },
   {

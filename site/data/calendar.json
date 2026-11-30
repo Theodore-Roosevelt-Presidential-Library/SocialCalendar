@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T15:11:38Z",
+ "generatedAt": "2026-11-30T18:14:58Z",
  "source": "hootsuite-rest-api",
  "window": {
   "start": "2026-11-16T00:00:00Z",
@@ -3029,6 +3029,107 @@
    ],
    "tags": [],
    "postUrl": "https://www.threads.com/@trlibrary/post/DgXdpMvIHvM",
+   "sequence": null
+  },
+  {
+   "id": "13125425665:138241752",
+   "profileId": "138241752",
+   "scheduledAt": "2026-11-30T21:00:00Z",
+   "state": "SCHEDULED",
+   "text": "Seven days. No utility power. Heat, light and air still running.\n\nThe Living Building Challenge asks a building to prove what it can do, not just promise it. One requirement: a shelter-in-place space that keeps heating, cooling, lighting and power going for a full week if the grid goes down.\n\nAt the Library, 792 solar panels and a 688 kWh battery system feed a microgrid that can cut loose from the utility and carry that space on its own. Overhead, a planted roof holds more than 140,000 native plants from about 60 regional species.\n\nConstruction News and Review and Tiffanie Reynolds go inside the build: the mass timber, the 240-foot rammed-earth wall, and crews who wired it all without a single exposed conduit in public spaces. Credit to the team behind it: JE Dunn Construction, Snøhetta, JLG Architects, Morrissey Engineering, ArchKey Solutions and Mercer Mass Timber. The Library is pursuing Living Certification.\n\nhttps://mycnr.com/project/theodore-roosevelt-presidential-library-built-to-run-a-week-without-power/  \n\n#LivingBuildingChallenge #MassTimber #NorthDakota #DareGreatly",
+   "media": [],
+   "tags": [],
+   "postUrl": null,
+   "sequence": null
+  },
+  {
+   "id": "13125425666:138236932",
+   "profileId": "138236932",
+   "scheduledAt": "2026-11-30T21:00:00Z",
+   "state": "SCHEDULED",
+   "text": "Seven days. No utility power. Heat, light and air still running.\n\nThe Living Building Challenge asks a building to prove what it can do, not just promise it. One requirement: a shelter-in-place space that keeps heating, cooling, lighting and power going for a full week if the grid goes down.\n\nAt the Library, 792 solar panels and a 688 kWh battery system feed a microgrid that can cut loose from the utility and carry that space on its own. Overhead, a planted roof holds more than 140,000 native plants from about 60 regional species.\n\nCNR Magazine and Tiffanie Reynolds go inside the build: the mass timber, the 240-foot rammed-earth wall, and crews who wired it all without a single exposed conduit in public spaces. Credit to the team behind it: JE Dunn, Snøhetta, JLG Architects, Morrissey Engineering, ArchKey Solutions and Mercer Mass Timber. The Library is pursuing Living Certification.\n\nhttps://mycnr.com/project/theodore-roosevelt-presidential-library-built-to-run-a-week-without-power/  \n\n#LivingBuildingChallenge #MassTimber #NorthDakota #DareGreatly",
+   "media": [
+    {
+     "src": "media/1fcba89b581e3e0b.jpg",
+     "w": 1000,
+     "h": 563,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": null,
+   "sequence": null
+  },
+  {
+   "id": "13125426070:138250117",
+   "profileId": "138250117",
+   "scheduledAt": "2026-11-30T21:00:00Z",
+   "state": "SCHEDULED",
+   "text": "Built to run a week without the grid. CNR Magazine's Tiffanie Reynolds on how the Library's microgrid, 792 solar panels and 688 kWh battery system meet a Living Building Challenge requirement. The Library is pursuing Living Certification. https://mycnr.com/project/theodore-roosevelt-presidential-library-built-to-run-a-week-without-power/ ",
+   "media": [
+    {
+     "src": "media/94a110fe1e8925bd.jpg",
+     "w": 1000,
+     "h": 563,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": null,
+   "sequence": null
+  },
+  {
+   "id": "13125426441:140309778",
+   "profileId": "140309778",
+   "scheduledAt": "2026-11-30T21:00:00Z",
+   "state": "SCHEDULED",
+   "text": "Built to run a week without the grid: CNR Magazine on the Library's microgrid and a Living Building Challenge requirement. The Library is pursuing Living Certification. https://mycnr.com/project/theodore-roosevelt-presidential-library-built-to-run-a-week-without-power/ ",
+   "media": [
+    {
+     "src": "media/544c7a3eb72e5541.jpg",
+     "w": 1000,
+     "h": 563,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": null,
+   "sequence": null
+  },
+  {
+   "id": "13125427269:138948229",
+   "profileId": "138948229",
+   "scheduledAt": "2026-11-30T21:00:00Z",
+   "state": "SCHEDULED",
+   "text": "Seven days. No utility power. Heat, light and air still running.\n\nThe Living Building Challenge asks a building to prove what it can do, not just promise it. One requirement: a shelter-in-place space that keeps heating, cooling, lighting and power going for a full week if the grid goes down.\n\nAt the Library, 792 solar panels and a 688 kWh battery system feed a microgrid that can cut loose from the utility and carry that space on its own. Overhead, a planted roof holds more than 140,000 native plants from about 60 regional species.\n\nCNR Magazine and Tiffanie Reynolds go inside the build, from the mass timber to the 240-foot rammed-earth wall. Credit to the team behind it: JE Dunn, @snohetta, @jlgarchitects, Morrissey Engineering, ArchKey Solutions and Mercer Mass Timber. The Library is pursuing Living Certification.\n\nRead the story: https://mycnr.com/project/theodore-roosevelt-presidential-library-built-to-run-a-week-without-power/\n\n#LivingBuildingChallenge #MassTimber #NorthDakota #DareGreatly",
+   "media": [
+    {
+     "src": "media/f5a0280540648578.jpg",
+     "w": 1000,
+     "h": 563,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": null,
+   "sequence": null
+  },
+  {
+   "id": "13125427455:138745276",
+   "profileId": "138745276",
+   "scheduledAt": "2026-11-30T21:00:00Z",
+   "state": "SCHEDULED",
+   "text": "Built to run a week without the grid: CNR Magazine on the Library's microgrid and a Living Building Challenge requirement. The Library is pursuing Living Certification. https://mycnr.com/project/theodore-roosevelt-presidential-library-built-to-run-a-week-without-power/  ",
+   "media": [
+    {
+     "src": "media/e98e0c008a57945b.jpg",
+     "w": 1000,
+     "h": 563,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": null,
    "sequence": null
   },
   {
