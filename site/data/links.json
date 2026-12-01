@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T12:23:34Z",
+ "generatedAt": "2026-12-01T15:15:20Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -418,25 +418,6 @@
     "src": "media/91475fde0c376f8c.jpg",
     "w": 1000,
     "h": 844
-   }
-  },
-  {
-   "id": "be1fcc5af6cb",
-   "url": "https://www.trlibrary.com/tr/early-life/harvard",
-   "host": "trlibrary.com",
-   "headline": "Roosevelt at Harvard: The Making of a Historian and Political Thinker",
-   "blurb": "Arriving at Harvard in 1876 at seventeen, Theodore brought insatiable curiosity and a body remade by exercise, becoming a historian and political…",
-   "publishAt": "2026-11-12T13:00:00Z",
-   "latestAt": "2026-11-12T13:00:00Z",
-   "channels": [
-    "TWITTER",
-    "FACEBOOKPAGE",
-    "LINKEDINCOMPANY"
-   ],
-   "thumb": {
-    "src": "media/66f0ded1f5be972d.jpg",
-    "w": 801,
-    "h": 1000
    }
   }
  ]
