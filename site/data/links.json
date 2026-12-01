@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-01T00:43:01Z",
+ "generatedAt": "2026-12-01T03:19:38Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "53ad3cf2c6af",
+   "url": "https://www.trlibrary.com/tr/people/edith-roosevelt",
+   "host": "trlibrary.com",
+   "headline": "Edith Kermit Carow Roosevelt",
+   "blurb": "Childhood friends on Manhattan's Union Square, Edith Kermit Carow and Theodore Roosevelt grew inseparable, and she became his wife and First Lady.",
+   "publishAt": "2026-12-02T13:00:00Z",
+   "latestAt": "2026-12-02T13:00:00Z",
+   "channels": [
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE",
+    "TWITTER"
+   ],
+   "thumb": {
+    "src": "media/f59c84da2171601c.jpg",
+    "w": 802,
+    "h": 1000
+   }
+  },
   {
    "id": "9587e02f22eb",
    "url": "https://www.trlibrary.com/tr/rise-to-power/san-juan-hill",
