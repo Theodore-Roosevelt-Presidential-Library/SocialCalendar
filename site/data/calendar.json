@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-01T21:13:15Z",
+ "generatedAt": "2026-12-02T00:36:48Z",
  "source": "hootsuite-rest-api",
  "window": {
-  "start": "2026-11-17T00:00:00Z",
-  "end": "2027-03-01T00:00:00Z"
+  "start": "2026-11-18T00:00:00Z",
+  "end": "2027-03-02T00:00:00Z"
  },
  "profiles": [
   {
@@ -79,114 +79,6 @@
  ],
  "tags": [],
  "posts": [
-  {
-   "id": "13123302200:138948229",
-   "profileId": "138948229",
-   "scheduledAt": "2026-11-17T20:21:13Z",
-   "state": "SENT",
-   "text": "The holidays at the Library start with North Dakota's own materials.\n\nRope that has worked cattle. Leather that carries a family's brand. Prairie grass, indigo bandanas, Hebron clay. North Dakota artisans are turning them into the trees at the center of Christmas at the Elkhorn, the Library's first holiday season.\n\nSee them lit for the first time at the Holiday Open House and Tree Lighting, Friday, November 20, at 5:30 p.m. Free and open to all.\n\nDesigned with @jlgarchitects. Made by artists Ashley Rieck, Olivia Bain, Prairie Rose Seminole, Thomas Christnagel and Giulio Angotti.\n\nMeet the makers: https://www.trlibrary.com/holidaytrees\n\n#ChristmasAtTheElkhorn #SpiritOfTheLand #DareGreatly #NorthDakota",
-   "media": [
-    {
-     "src": "media/ab143d5189832295.jpg",
-     "w": 1000,
-     "h": 563,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://www.instagram.com/reel/Df2xuD2CmzO/",
-   "sequence": null
-  },
-  {
-   "id": "13123302744:138250117",
-   "profileId": "138250117",
-   "scheduledAt": "2026-11-17T20:23:34Z",
-   "state": "SENT",
-   "text": "The holidays at the Library start with North Dakota's own materials.\n\nRope that has worked cattle. Leather that carries a family's brand. Prairie grass, indigo bandanas, Hebron clay. North Dakota artisans are turning them into the trees at the center of Christmas at the Elkhorn, the Library's first holiday season.\n\nSee them lit for the first time at the Holiday Open House and Tree Lighting, Friday, November 20, at 5:30 p.m. Free and open to all.\n\nDesigned with @JLGArchitects. Made by artists Ashley Rieck, Olivia Bain, Prairie Rose Seminole, Thomas Christnagel and Giulio Angotti.\n\nMeet the makers: https://www.trlibrary.com/holidaytrees \n\n#ChristmasAtTheElkhorn #SpiritOfTheLand #DareGreatly #NorthDakota",
-   "media": [
-    {
-     "src": "media/79cdad93d9086fa6.jpg",
-     "w": 1000,
-     "h": 563,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://x.com/783364650180104192/status/2122787864593190928",
-   "sequence": null
-  },
-  {
-   "id": "13123303621:138745276",
-   "profileId": "138745276",
-   "scheduledAt": "2026-11-17T20:27:31Z",
-   "state": "SENT",
-   "text": "The holidays at the Library start with North Dakota's own materials: rope, leather, prairie grass, bandanas and clay, shaped into trees by North Dakota artisans. Designed with JLG Architects. Tree lighting Friday, Nov. 20, 5:30 p.m. https://www.trlibrary.com/holidaytrees #DareGreatly",
-   "media": [
-    {
-     "src": "media/1ab5466e2ba7d17b.jpg",
-     "w": 1000,
-     "h": 563,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://www.threads.com/@trlibrary/post/Df2ycGnyBc9",
-   "sequence": null
-  },
-  {
-   "id": "13123303622:140309778",
-   "profileId": "140309778",
-   "scheduledAt": "2026-11-17T20:27:31Z",
-   "state": "SENT",
-   "text": "The holidays at the Library start with North Dakota's own materials: rope, leather, prairie grass, bandanas and clay, shaped into trees by North Dakota artisans. Designed with JLG Architects. Tree lighting Friday, Nov. 20, 5:30 p.m. https://www.trlibrary.com/holidaytrees #DareGreatly",
-   "media": [
-    {
-     "src": "media/1ab5466e2ba7d17b.jpg",
-     "w": 1000,
-     "h": 563,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://bsky.app/profile/trpl.bsky.social/post/3n2juxexcow24",
-   "sequence": null
-  },
-  {
-   "id": "13123304925:138236932",
-   "profileId": "138236932",
-   "scheduledAt": "2026-11-17T20:32:39Z",
-   "state": "SENT",
-   "text": "The holidays at the Library start with North Dakota's own materials.\n\nRope that has worked cattle. Leather that carries a family's brand. Prairie grass, indigo bandanas, Hebron clay. North Dakota artisans are turning them into the trees at the center of Christmas at the Elkhorn, the Library's first holiday season.\n\nSee them lit for the first time at the Holiday Open House and Tree Lighting, Friday, November 20, at 5:30 p.m. Free and open to all.\n\nDesigned with JLG Architects. Made by artists Ashley Rieck, Olivia Bain, Prairie Rose Seminole, Thomas Christnagel and Giulio Angotti.\n\nMeet the makers: https://www.trlibrary.com/holidaytrees\n\n#ChristmasAtTheElkhorn #SpiritOfTheLand #DareGreatly #NorthDakota",
-   "media": [
-    {
-     "src": "media/2730d116f893070b.jpg",
-     "w": 1000,
-     "h": 563,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://www.facebook.com/reel/1157827500085137/",
-   "sequence": null
-  },
-  {
-   "id": "13123304926:138241752",
-   "profileId": "138241752",
-   "scheduledAt": "2026-11-17T20:32:39Z",
-   "state": "SENT",
-   "text": "The holidays at the Library start with North Dakota's own materials.\n\nRope that has worked cattle. Leather that carries a family's brand. Prairie grass, indigo bandanas, Hebron clay. North Dakota artisans are turning them into the trees at the center of Christmas at the Elkhorn, the Library's first holiday season.\n\nSee them lit for the first time at the Holiday Open House and Tree Lighting, Friday, November 20, at 5:30 p.m. Free and open to all.\n\nDesigned with JLG Architects. Made by artists Ashley Rieck, Olivia Bain, Prairie Rose Seminole, Thomas Christnagel and Giulio Angotti.\n\nMeet the makers: https://www.trlibrary.com/holidaytrees\n\n#ChristmasAtTheElkhorn #SpiritOfTheLand #DareGreatly #NorthDakota",
-   "media": [
-    {
-     "src": "media/2730d116f893070b.jpg",
-     "w": 1000,
-     "h": 563,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528555826417000449",
-   "sequence": null
-  },
   {
    "id": "13123306654:140309778",
    "profileId": "140309778",
@@ -3313,6 +3205,114 @@
    "sequence": null
   },
   {
+   "id": "13125797938:138250117",
+   "profileId": "138250117",
+   "scheduledAt": "2026-12-02T00:00:00Z",
+   "state": "SENT",
+   "text": "Can two people who disagree still have a real conversation? @ScottJenningsKY joins Ted Roosevelt V on Good Citizen to talk political debate, blunt-force politics and American patriotism.\n\n🎧 https://www.trlibrary.com/podcast/good-citizen/scott-jennings-political-debate-blunt-force-action-and-american-patriotism  ",
+   "media": [
+    {
+     "src": "media/028623e1217109b2.jpg",
+     "w": 1000,
+     "h": 1000,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": "https://x.com/783364650180104192/status/2127915668246761919",
+   "sequence": null
+  },
+  {
+   "id": "13125798079:140309778",
+   "profileId": "140309778",
+   "scheduledAt": "2026-12-02T00:00:00Z",
+   "state": "SENT",
+   "text": "Can two people who disagree still have a real conversation? Scott Jennings joins Ted Roosevelt V on Good Citizen to talk debate, blunt-force politics and American patriotism.\n\nhttps://www.trlibrary.com/podcast/good-citizen/scott-jennings-political-debate-blunt-force-action-and-american-patriotism ",
+   "media": [
+    {
+     "src": "media/062dbad0c92b3ef0.jpg",
+     "w": 1000,
+     "h": 1000,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": "https://bsky.app/profile/trpl.bsky.social/post/3n3nhffz5h32b",
+   "sequence": null
+  },
+  {
+   "id": "13125798230:138948229",
+   "profileId": "138948229",
+   "scheduledAt": "2026-12-02T00:00:00Z",
+   "state": "SENT",
+   "text": "Can two people who disagree still have a real conversation? On the latest Good Citizen, CNN commentator @scottjenningsky sits down with Ted Roosevelt V to talk political debate, blunt-force politics and American patriotism.\n\nThey don't always agree. They listen anyway.\n\n🎧 Full episode and transcript at the link in bio: https://www.trlibrary.com/podcast/good-citizen/scott-jennings-political-debate-blunt-force-action-and-american-patriotism \n\n#GoodCitizen #TheodoreRoosevelt #Podcast",
+   "media": [
+    {
+     "src": "media/8558f267f862abd3.jpg",
+     "w": 1000,
+     "h": 1000,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": "https://www.instagram.com/reel/DgbNVzfS3HF/",
+   "sequence": null
+  },
+  {
+   "id": "13125798428:138241752",
+   "profileId": "138241752",
+   "scheduledAt": "2026-12-02T00:00:00Z",
+   "state": "SENT",
+   "text": "Can two people who disagree still have a real conversation?\n\nOn the latest Good Citizen, CNN senior political commentator Scott Jennings joins host Ted Roosevelt V to talk about political debate, blunt-force politics and American patriotism. They differ on plenty, and they make the case for arguing in good faith and listening to the other side.\n\n🎧 Listen and read the full transcript: https://www.trlibrary.com/podcast/good-citizen/scott-jennings-political-debate-blunt-force-action-and-american-patriotism ",
+   "media": [
+    {
+     "src": "media/1eb8c038028b5a3a.jpg",
+     "w": 1000,
+     "h": 1000,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533681386340159488",
+   "sequence": null
+  },
+  {
+   "id": "13125798636:138236932",
+   "profileId": "138236932",
+   "scheduledAt": "2026-12-02T00:00:00Z",
+   "state": "SENT",
+   "text": "Can two people who disagree still have a real conversation? On the latest Good Citizen, CNN commentator Scott Jennings sits down with Ted Roosevelt V to talk political debate, blunt-force politics and American patriotism.\n\nThey don't always agree. They listen anyway.\n\n🎧 Listen and read the transcript: https://www.trlibrary.com/podcast/good-citizen/scott-jennings-political-debate-blunt-force-action-and-american-patriotism ",
+   "media": [
+    {
+     "src": "media/3d1324a8df790c28.jpg",
+     "w": 1000,
+     "h": 1000,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": "https://www.facebook.com/reel/1118386484429646/",
+   "sequence": null
+  },
+  {
+   "id": "13125798740:138745276",
+   "profileId": "138745276",
+   "scheduledAt": "2026-12-02T00:00:00Z",
+   "state": "SENT",
+   "text": "Can two people who disagree still have a real conversation? @scottjenningsky joins Ted Roosevelt V on Good Citizen to talk political debate, blunt-force politics and American patriotism. They don't always agree. They listen anyway.\n\n🎧 https://www.trlibrary.com/podcast/good-citizen/scott-jennings-political-debate-blunt-force-action-and-american-patriotism ",
+   "media": [
+    {
+     "src": "media/a68d0ba0107b6371.jpg",
+     "w": 1000,
+     "h": 1000,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": "https://www.threads.com/@trlibrary/post/DgbN7tVgKaH",
+   "sequence": null
+  },
+  {
    "id": "13123339959:138241752",
    "profileId": "138241752",
    "scheduledAt": "2026-12-02T13:00:00Z",
@@ -3485,6 +3485,60 @@
      "src": "media/6b7b832c1b61f449.jpg",
      "w": 1000,
      "h": 1000,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": null,
+   "sequence": null
+  },
+  {
+   "id": "13125797159:138948229",
+   "profileId": "138948229",
+   "scheduledAt": "2026-12-02T18:00:00Z",
+   "state": "SCHEDULED",
+   "text": "Who do you call when you want to start building a Library that will later be described by @ArchDigest as \"stunning\"  and \"dynamic as any piece of nature\"? \n\nIn the case of the TRPL, the answer was Ken Vein. \n\nThis Saturday at 2 PM, join us for a special offering of our Architecture and Sustainability Tour, featuring TRPL employee #3, Ken Vein, and Manager of Education Marcie Woehl. Together, the two will explore insider details of the building, revealing the thought and care that went into nearly every detail of the Library's creation, from picking the plot of land to the final touches made this summer. \n\nLimited quantity available. Tickets can be purchased online (\"Visit\" > \"Specialty Tours\" > \"Architecture and Sustainability\") or at the front desk. \n\n#architecture #sustainability #BTS #Library #construction #engineering #BuildingTour #SustainableDesign #ArchitectureLovers",
+   "media": [
+    {
+     "src": "media/b05c9cd2fcb550a4.jpg",
+     "w": 540,
+     "h": 675,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": null,
+   "sequence": null
+  },
+  {
+   "id": "13125797160:138250117",
+   "profileId": "138250117",
+   "scheduledAt": "2026-12-02T18:00:00Z",
+   "state": "SCHEDULED",
+   "text": "Who do you call when you want to start building a Library that will later be described by @ArchDigest as \"stunning\"  and \"dynamic as any piece of nature\"? \n\nIn the case of the TRPL, the answer was Ken Vein. \n\nThis Saturday at 2 PM, join us for a special offering of our Architecture and Sustainability Tour, featuring TRPL employee #3, Ken Vein, and Manager of Education Marcie Woehl. Together, the two will explore insider details of the building, revealing the thought and care that went into nearly every detail of the Library's creation, from picking the plot of land to the final touches made this summer. \n\nLimited quantity available. Tickets can be purchased online (\"Visit\" > \"Specialty Tours\" > \"Architecture and Sustainability\") or at the front desk. \n\n#architecture #sustainability #BTS #Library #construction #engineering #BuildingTour #SustainableDesign #ArchitectureLovers",
+   "media": [
+    {
+     "src": "media/b05c9cd2fcb550a4.jpg",
+     "w": 540,
+     "h": 675,
+     "kind": "image"
+    }
+   ],
+   "tags": [],
+   "postUrl": null,
+   "sequence": null
+  },
+  {
+   "id": "13125797161:138236932",
+   "profileId": "138236932",
+   "scheduledAt": "2026-12-02T18:00:00Z",
+   "state": "SCHEDULED",
+   "text": "Who do you call when you want to start building a Library that will later be described by Architectural Digest as \"stunning\"  and \"dynamic as any piece of nature\"? \n\nIn the case of the TRPL, the answer was Ken Vein. \n\nThis Saturday at 2 PM, join us for a special offering of our Architecture and Sustainability Tour, featuring TRPL employee #3, Ken Vein, and Manager of Education Marcie Woehl. Together, the two will explore insider details of the building, revealing the thought and care that went into nearly every detail of the Library's creation, from picking the plot of land to the final touches made this summer. \n\nLimited quantity available. Tickets can be purchased online (\"Visit\" > \"Specialty Tours\" > \"Architecture and Sustainability\") or at the front desk. \n\n#architecture #sustainability #BTS #Library #construction #engineering #BuildingTour #SustainableDesign #ArchitectureLovers",
+   "media": [
+    {
+     "src": "media/b05c9cd2fcb550a4.jpg",
+     "w": 540,
+     "h": 675,
      "kind": "image"
     }
    ],

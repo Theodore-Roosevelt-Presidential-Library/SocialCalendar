@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T21:14:44Z",
+ "generatedAt": "2026-12-02T00:38:53Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -22,6 +22,28 @@
    "thumb": {
     "src": "media/f59c84da2171601c.jpg",
     "w": 802,
+    "h": 1000
+   }
+  },
+  {
+   "id": "c62d48d46618",
+   "url": "https://www.trlibrary.com/podcast/good-citizen/scott-jennings-political-debate-blunt-force-action-and-american-patriotism",
+   "host": "trlibrary.com",
+   "headline": "Scott Jennings on Political Debate, Blunt Force Action, and American Patriotism",
+   "blurb": "Scott Jennings believes Americans will tolerate a pugilist president if the punches get results.",
+   "publishAt": "2026-12-02T00:00:00Z",
+   "latestAt": "2026-12-02T00:00:00Z",
+   "channels": [
+    "TWITTER",
+    "BLUESKY",
+    "INSTAGRAMBUSINESS",
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE",
+    "THREADS"
+   ],
+   "thumb": {
+    "src": "media/028623e1217109b2.jpg",
+    "w": 1000,
     "h": 1000
    }
   },
@@ -306,7 +328,7 @@
    "host": "trlibrary.com",
    "headline": "The Holiday Trees at the Library in Medora, North Dakota",
    "blurb": "Six holiday trees made by North Dakota artisans from ranch leather, lariats, prairie grass, bandanas and clay are on view at the Library in Medora.",
-   "publishAt": "2026-11-17T20:21:13Z",
+   "publishAt": "2026-11-19T16:00:00Z",
    "latestAt": "2026-11-20T16:00:00Z",
    "channels": [
     "THREADS",
@@ -399,25 +421,6 @@
     "src": "media/0659e1976a23325d.jpg",
     "w": 1000,
     "h": 591
-   }
-  },
-  {
-   "id": "433db63fe57c",
-   "url": "https://www.trlibrary.com/tr/legacy/teddy-bear",
-   "host": "trlibrary.com",
-   "headline": "The Teddy Bear: A Moment of Mercy That Became an Icon",
-   "blurb": "On a 1902 Mississippi hunt, Roosevelt refused to shoot a captive black bear—a moment of mercy that inspired the beloved teddy bear.",
-   "publishAt": "2026-11-14T13:00:00Z",
-   "latestAt": "2026-11-14T13:00:00Z",
-   "channels": [
-    "TWITTER",
-    "FACEBOOKPAGE",
-    "LINKEDINCOMPANY"
-   ],
-   "thumb": {
-    "src": "media/91475fde0c376f8c.jpg",
-    "w": 1000,
-    "h": 844
    }
   }
  ]
