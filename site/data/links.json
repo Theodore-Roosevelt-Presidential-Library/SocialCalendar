@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-02T00:38:53Z",
+ "generatedAt": "2026-12-02T03:19:18Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "b0688272ad05",
+   "url": "https://www.trlibrary.com/tr/speeches/first-annual-message",
+   "host": "trlibrary.com",
+   "headline": "First Annual Message to Congress (1901)",
+   "blurb": "Roosevelt's first message to Congress, sent December 3, 1901, just three months after McKinley's assassination—a written blueprint for his presidency.",
+   "publishAt": "2026-12-03T13:00:00Z",
+   "latestAt": "2026-12-03T13:00:00Z",
+   "channels": [
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE",
+    "TWITTER"
+   ],
+   "thumb": {
+    "src": "media/0d07bf36df09d653.jpg",
+    "w": 801,
+    "h": 1000
+   }
+  },
   {
    "id": "53ad3cf2c6af",
    "url": "https://www.trlibrary.com/tr/people/edith-roosevelt",
