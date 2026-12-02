@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T12:23:01Z",
+ "generatedAt": "2026-12-02T15:14:07Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -22,6 +22,27 @@
    "thumb": {
     "src": "media/0d07bf36df09d653.jpg",
     "w": 801,
+    "h": 1000
+   }
+  },
+  {
+   "id": "1714d4947f92",
+   "url": "https://www.experienceland.org/bold-st-nicks2026",
+   "host": "Experience LAND",
+   "headline": "Tomorrow: Bold St. Nick's.",
+   "blurb": "",
+   "publishAt": "2026-12-02T18:00:00Z",
+   "latestAt": "2026-12-02T18:00:00Z",
+   "channels": [
+    "TWITTER",
+    "FACEBOOKPAGE",
+    "THREADS",
+    "BLUESKY",
+    "LINKEDINCOMPANY"
+   ],
+   "thumb": {
+    "src": "media/dde0defdff5a1b61.jpg",
+    "w": 1000,
     "h": 1000
    }
   },
@@ -418,28 +439,6 @@
     "src": "media/0922fa16d6c67c31.jpg",
     "w": 801,
     "h": 1000
-   }
-  },
-  {
-   "id": "5462fd58f27c",
-   "url": "https://blooloop.com/theodore-roosevelt-presidential-library-storytelling/",
-   "host": "blooloop",
-   "headline": "​Theodore Roosevelt Presidential Library: immersive storytelling & sustainability",
-   "blurb": "The project offers lessons in integrating complex AV, interactive storytelling and environmental performance",
-   "publishAt": "2026-11-15T17:00:00Z",
-   "latestAt": "2026-11-15T17:00:00Z",
-   "channels": [
-    "LINKEDINCOMPANY",
-    "TWITTER",
-    "INSTAGRAMBUSINESS",
-    "BLUESKY",
-    "FACEBOOKPAGE",
-    "THREADS"
-   ],
-   "thumb": {
-    "src": "media/0659e1976a23325d.jpg",
-    "w": 1000,
-    "h": 591
    }
   }
  ]
