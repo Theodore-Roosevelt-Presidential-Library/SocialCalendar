@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-03T00:40:21Z",
+ "generatedAt": "2026-12-03T03:19:23Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "1254f22d3723",
+   "url": "https://www.trlibrary.com/tr/presidency/second-term",
+   "host": "trlibrary.com",
+   "headline": "Theodore Roosevelt's Second Term",
+   "blurb": "Theodore Roosevelt's second term: the Portsmouth treaty and a Nobel Peace Prize, the Pure Food and Drug Act, the Great White Fleet and the…",
+   "publishAt": "2026-12-04T13:00:00Z",
+   "latestAt": "2026-12-04T13:00:00Z",
+   "channels": [
+    "TWITTER",
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE"
+   ],
+   "thumb": {
+    "src": "media/c09a8591ea80e99c.jpg",
+    "w": 1000,
+    "h": 802
+   }
+  },
   {
    "id": "b0688272ad05",
    "url": "https://www.trlibrary.com/tr/speeches/first-annual-message",
