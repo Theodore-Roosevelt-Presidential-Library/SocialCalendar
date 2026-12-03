@@ -1658,5 +1658,12 @@
   "description": null,
   "image": null,
   "site": "Experience LAND"
+ },
+ "https://www.architecturaldigest.com/gallery/ad100-2027-museums-cultural-centers": {
+  "final": "https://www.architecturaldigest.com/gallery/ad100-2027-museums-cultural-centers",
+  "title": "7 Cultural Projects That Changed Architecture in 2026",
+  "description": "These are a few of the AD100-designed buildings making art, beauty, and self-expression accessible to all",
+  "image": "https://media.architecturaldigest.com/photos/6b0ee4c778cfae1bb39e7276/16:9/w_1280,c_limit/OF052026AM-111.jpg",
+  "site": "Architectural Digest"
  }
 }

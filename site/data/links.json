@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:23:19Z",
+ "generatedAt": "2026-12-03T15:15:33Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -23,6 +23,26 @@
     "src": "media/c09a8591ea80e99c.jpg",
     "w": 1000,
     "h": 802
+   }
+  },
+  {
+   "id": "ff55c08c6075",
+   "url": "https://www.architecturaldigest.com/gallery/ad100-2027-museums-cultural-centers",
+   "host": "Architectural Digest",
+   "headline": "7 Cultural Projects That Changed Architecture in 2026",
+   "blurb": "These are a few of the AD100-designed buildings making art, beauty, and self-expression accessible to all",
+   "publishAt": "2026-12-03T23:00:00Z",
+   "latestAt": "2026-12-03T23:00:00Z",
+   "channels": [
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE",
+    "TWITTER",
+    "BLUESKY"
+   ],
+   "thumb": {
+    "src": "media/oged2db2e29756f1.jpg",
+    "w": 1000,
+    "h": 563
    }
   },
   {
@@ -419,25 +439,6 @@
    "thumb": {
     "src": "media/358bba6089455cb8.jpg",
     "w": 801,
-    "h": 1000
-   }
-  },
-  {
-   "id": "777a59832f33",
-   "url": "https://www.trlibrary.com/tr/post-presidency/bull-moose",
-   "host": "trlibrary.com",
-   "headline": "The Bull Moose Campaign of 1912: The Third-Party Insurgency",
-   "blurb": "After breaking with President Taft over progressive reform, Roosevelt launched a bold third-party run in 1912 as the Bull Moose candidate.",
-   "publishAt": "2026-11-19T13:00:00Z",
-   "latestAt": "2026-11-19T13:00:00Z",
-   "channels": [
-    "TWITTER",
-    "LINKEDINCOMPANY",
-    "FACEBOOKPAGE"
-   ],
-   "thumb": {
-    "src": "media/b5ff07790952dc34.jpg",
-    "w": 802,
     "h": 1000
    }
   }
