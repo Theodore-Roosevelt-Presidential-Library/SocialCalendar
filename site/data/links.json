@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-05T00:29:01Z",
+ "generatedAt": "2026-12-05T03:14:34Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "ed110705a4d7",
+   "url": "https://www.trlibrary.com/tr/badlands/maltese-cross",
+   "host": "trlibrary.com",
+   "headline": "Maltese Cross Ranch: Roosevelt's Dakota Foothold",
+   "blurb": "Seven miles south of Medora on the Little Missouri, the Maltese Cross Ranch was Roosevelt's first tangible commitment to the Dakota frontier.",
+   "publishAt": "2026-12-06T13:00:00Z",
+   "latestAt": "2026-12-06T13:00:00Z",
+   "channels": [
+    "TWITTER",
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE"
+   ],
+   "thumb": {
+    "src": "media/c130ac19d9c7eccf.jpg",
+    "w": 1000,
+    "h": 655
+   }
+  },
   {
    "id": "cecdaf429d65",
    "url": "https://www.trlibrary.com/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
