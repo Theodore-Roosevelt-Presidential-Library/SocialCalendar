@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:15:43Z",
+ "generatedAt": "2026-12-05T15:11:00Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -440,25 +440,6 @@
     "src": "media/e618e609a601fce6.jpg",
     "w": 1000,
     "h": 637
-   }
-  },
-  {
-   "id": "c370c0a3d345",
-   "url": "https://www.trlibrary.com/tr/people/edith-roosevelt/white-house-renovation",
-   "host": "trlibrary.com",
-   "headline": "Remaking the White House, 1902",
-   "blurb": "In 1902 Edith Roosevelt called in architect Charles McKim.",
-   "publishAt": "2026-11-21T13:00:00Z",
-   "latestAt": "2026-11-21T13:00:00Z",
-   "channels": [
-    "LINKEDINCOMPANY",
-    "FACEBOOKPAGE",
-    "TWITTER"
-   ],
-   "thumb": {
-    "src": "media/d25c164114a4dedd.jpg",
-    "w": 801,
-    "h": 1000
    }
   }
  ]
