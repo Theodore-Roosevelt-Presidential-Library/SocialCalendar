@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:09:29Z",
+ "generatedAt": "2026-12-05T18:11:37Z",
  "source": "hootsuite-rest-api",
  "window": {
   "start": "2026-11-21T00:00:00Z",
@@ -3438,7 +3438,7 @@
    "id": "13125915619:138948229",
    "profileId": "138948229",
    "scheduledAt": "2026-12-05T17:15:00Z",
-   "state": "SCHEDULED",
+   "state": "SENT",
    "text": "",
    "media": [
     {
@@ -3449,14 +3449,14 @@
     }
    ],
    "tags": [],
-   "postUrl": null,
+   "postUrl": "https://www.instagram.com/stories/trlibrary/4045581462102891857",
    "sequence": null
   },
   {
    "id": "13125915620:138236932",
    "profileId": "138236932",
    "scheduledAt": "2026-12-05T17:15:00Z",
-   "state": "SCHEDULED",
+   "state": "SENT",
    "text": "",
    "media": [
     {
@@ -3467,7 +3467,7 @@
     }
    ],
    "tags": [],
-   "postUrl": null,
+   "postUrl": "https://facebook.com/stories/101100505576802/UzpfSVNDOjE4MzAwMTM3NjEzNzQyNTA=/?view_single=1",
    "sequence": null
   },
   {
