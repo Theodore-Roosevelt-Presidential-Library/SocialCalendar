@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T12:14:54Z",
+ "generatedAt": "2026-12-06T15:10:08Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -421,25 +421,6 @@
     "src": "media/8d5d53f99cf3e8dd.jpg",
     "w": 1000,
     "h": 1000
-   }
-  },
-  {
-   "id": "2762c9c6cdaf",
-   "url": "https://www.trlibrary.com/tr/people/bamie",
-   "host": "trlibrary.com",
-   "headline": "Bamie Roosevelt Cowles: The Politically Connected Sister",
-   "blurb": "TR's resilient older sister, Bamie Roosevelt Cowles overcame a childhood spinal illness to become one of his shrewdest, most trusted advisers.",
-   "publishAt": "2026-11-23T13:00:00Z",
-   "latestAt": "2026-11-23T13:00:00Z",
-   "channels": [
-    "TWITTER",
-    "FACEBOOKPAGE",
-    "LINKEDINCOMPANY"
-   ],
-   "thumb": {
-    "src": "media/763a9c72c2921a0a.jpg",
-    "w": 1000,
-    "h": 678
    }
   }
  ]
