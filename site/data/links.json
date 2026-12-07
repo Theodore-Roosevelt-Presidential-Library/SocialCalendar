@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-07T00:31:55Z",
+ "generatedAt": "2026-12-07T03:17:17Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "a6b1ea15ed1b",
+   "url": "https://www.trlibrary.com/tr/presidency/conservation/antiquities-act",
+   "host": "trlibrary.com",
+   "headline": "The Antiquities Act of 1906: Roosevelt's Conservation Superpower",
+   "blurb": "The Antiquities Act of 1906 gave Roosevelt sweeping power to shield archaeological sites and public lands as national monuments with a stroke of the…",
+   "publishAt": "2026-12-08T13:00:00Z",
+   "latestAt": "2026-12-08T13:00:00Z",
+   "channels": [
+    "TWITTER",
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE"
+   ],
+   "thumb": {
+    "src": "media/ccf5bbc3082746fb.jpg",
+    "w": 1000,
+    "h": 658
+   }
+  },
   {
    "id": "9f2b4d79e27a",
    "url": "https://www.trlibrary.com/tr/presidency/conservation/national-monuments",
