@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T12:16:57Z",
+ "generatedAt": "2026-12-07T15:12:54Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -417,28 +417,6 @@
    "thumb": {
     "src": "media/35f89004407343cd.jpg",
     "w": 906,
-    "h": 1000
-   }
-  },
-  {
-   "id": "90010a1a4e04",
-   "url": "https://api.10best.com/qr/67017/",
-   "host": "10Best",
-   "headline": "The Theodore Roosevelt Presidential Library is up for Best New Museum in the USA TODAY…",
-   "blurb": "10Best provides its users with original, unbiased, and experiential travel content 10Best provides its users with original, unbiased, and…",
-   "publishAt": "2026-11-23T17:05:00Z",
-   "latestAt": "2026-11-23T17:05:00Z",
-   "channels": [
-    "LINKEDINCOMPANY",
-    "FACEBOOKPAGE",
-    "INSTAGRAMBUSINESS",
-    "THREADS",
-    "TWITTER",
-    "BLUESKY"
-   ],
-   "thumb": {
-    "src": "media/8d5d53f99cf3e8dd.jpg",
-    "w": 1000,
     "h": 1000
    }
   }
