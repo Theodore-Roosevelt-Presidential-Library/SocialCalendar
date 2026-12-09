@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T12:21:13Z",
+ "generatedAt": "2026-12-09T15:13:57Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -23,6 +23,25 @@
     "src": "media/f654bb4ab18f7ebe.jpg",
     "w": 802,
     "h": 1000
+   }
+  },
+  {
+   "id": "9f2b4d79e27a",
+   "url": "https://www.trlibrary.com/tr/presidency/conservation/national-monuments",
+   "host": "trlibrary.com",
+   "headline": "National Monuments Proclaimed by Theodore Roosevelt",
+   "blurb": "Using the Antiquities Act, Theodore Roosevelt proclaimed the country's first national monuments, beginning with Devils Tower, Wyoming, on September…",
+   "publishAt": "2026-12-07T13:00:00Z",
+   "latestAt": "2026-12-09T13:00:00Z",
+   "channels": [
+    "TWITTER",
+    "FACEBOOKPAGE",
+    "LINKEDINCOMPANY"
+   ],
+   "thumb": {
+    "src": "media/519f10c8cf391349.jpg",
+    "w": 1000,
+    "h": 563
    }
   },
   {
@@ -64,25 +83,6 @@
     "src": "media/ccf5bbc3082746fb.jpg",
     "w": 1000,
     "h": 658
-   }
-  },
-  {
-   "id": "9f2b4d79e27a",
-   "url": "https://www.trlibrary.com/tr/presidency/conservation/national-monuments",
-   "host": "trlibrary.com",
-   "headline": "National Monuments Proclaimed by Theodore Roosevelt",
-   "blurb": "Using the Antiquities Act, Theodore Roosevelt proclaimed the country's first national monuments, beginning with Devils Tower, Wyoming, on September…",
-   "publishAt": "2026-12-07T13:00:00Z",
-   "latestAt": "2026-12-07T13:00:00Z",
-   "channels": [
-    "TWITTER",
-    "FACEBOOKPAGE",
-    "LINKEDINCOMPANY"
-   ],
-   "thumb": {
-    "src": "media/519f10c8cf391349.jpg",
-    "w": 1000,
-    "h": 563
    }
   },
   {
