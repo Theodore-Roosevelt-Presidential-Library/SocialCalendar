@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-09T00:30:17Z",
+ "generatedAt": "2026-12-09T03:16:52Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "eea53621871d",
+   "url": "https://www.trlibrary.com/tr/presidency/nobel-peace-prize",
+   "host": "trlibrary.com",
+   "headline": "Why Theodore Roosevelt Won the Nobel Peace Prize",
+   "blurb": "In 1905 Roosevelt brought Russia and Japan to peace talks in Portsmouth, New Hampshire.",
+   "publishAt": "2026-12-10T13:00:00Z",
+   "latestAt": "2026-12-10T13:00:00Z",
+   "channels": [
+    "FACEBOOKPAGE",
+    "LINKEDINCOMPANY",
+    "TWITTER"
+   ],
+   "thumb": {
+    "src": "media/f654bb4ab18f7ebe.jpg",
+    "w": 802,
+    "h": 1000
+   }
+  },
   {
    "id": "11a11d75054b",
    "url": "https://10best.usatoday.com/awards/theodore-roosevelt-presidential-library-medora-north-dakota/",
