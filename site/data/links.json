@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T15:13:57Z",
+ "generatedAt": "2026-12-09T18:15:42Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -22,6 +22,50 @@
    "thumb": {
     "src": "media/f654bb4ab18f7ebe.jpg",
     "w": 802,
+    "h": 1000
+   }
+  },
+  {
+   "id": "905de21a425a",
+   "url": "https://www.trlibrary.com/next-250",
+   "host": "trlibrary.com",
+   "headline": "To the Next 250",
+   "blurb": "North Dakota educators are invited to write one classroom lesson built on a Theodore Roosevelt primary source, present it at the Theodore Roosevelt…",
+   "publishAt": "2026-12-09T20:00:00Z",
+   "latestAt": "2026-12-09T20:00:00Z",
+   "channels": [
+    "FACEBOOKPAGE",
+    "LINKEDINCOMPANY",
+    "INSTAGRAMBUSINESS",
+    "BLUESKY",
+    "TWITTER",
+    "THREADS"
+   ],
+   "thumb": {
+    "src": "media/5ef9e1a6e04c7ada.jpg",
+    "w": 540,
+    "h": 675
+   }
+  },
+  {
+   "id": "e5e2b45996cd",
+   "url": "https://www.trlibrary.com/holiday-2026",
+   "host": "trlibrary.com",
+   "headline": "Tomorrow night, the Library stays open late.",
+   "blurb": "Christmas at the Elkhorn takes its name from Theodore Roosevelt’s Badlands ranch, where winter meant making things by hand.",
+   "publishAt": "2026-11-29T19:00:00Z",
+   "latestAt": "2026-12-09T18:00:00Z",
+   "channels": [
+    "BLUESKY",
+    "INSTAGRAMBUSINESS",
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE",
+    "THREADS",
+    "TWITTER"
+   ],
+   "thumb": {
+    "src": "media/fd4a9e6f6374da0a.jpg",
+    "w": 800,
     "h": 1000
    }
   },
@@ -323,28 +367,6 @@
     "src": "media/15183ebe3a63d0b9.jpg",
     "w": 800,
     "h": 1000
-   }
-  },
-  {
-   "id": "e5e2b45996cd",
-   "url": "https://www.trlibrary.com/holiday-2026",
-   "host": "trlibrary.com",
-   "headline": "Tickets are still available for Elkhorn Evenings, part of Christmas at the Elkhorn: a new…",
-   "blurb": "Christmas at the Elkhorn takes its name from Theodore Roosevelt’s Badlands ranch, where winter meant making things by hand.",
-   "publishAt": "2026-11-29T19:00:00Z",
-   "latestAt": "2026-11-29T19:00:00Z",
-   "channels": [
-    "TWITTER",
-    "FACEBOOKPAGE",
-    "BLUESKY",
-    "THREADS",
-    "LINKEDINCOMPANY",
-    "INSTAGRAMBUSINESS"
-   ],
-   "thumb": {
-    "src": "media/e766437eeda7d34a.jpg",
-    "w": 540,
-    "h": 675
    }
   },
   {

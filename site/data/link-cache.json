@@ -1693,5 +1693,12 @@
   "description": "Theodore Roosevelt credited the North Dakota Badlands with making him president, so it’s fitting that his library opened there on July 4, 2026. The Snohetta-designed building hunkers low against the buttes and exhibits whisk visitors from a recreated Elkhorn Ranch to the Amazon River. The real conversation piece is an AI version of TR himself ready to field questions with characteristic bluster.",
   "image": "https://img2.10bestmedia.com/Images/Photos/437058/Theodore-Roosevelt-Presidential-Library_54_990x660.jpg",
   "site": null
+ },
+ "https://trlibrary.com/next-250": {
+  "final": "https://www.trlibrary.com/next-250",
+  "title": "To the Next 250",
+  "description": "North Dakota educators are invited to write one classroom lesson built on a Theodore Roosevelt primary source, present it at the Theodore Roosevelt Presidential",
+  "image": "https://www.trlibrary.com/themes/custom/trpl/images/metatags/logo.jpeg",
+  "site": "Theodore Roosevelt Presidential Library"
  }
 }
