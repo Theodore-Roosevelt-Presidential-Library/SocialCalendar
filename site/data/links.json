@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T18:15:42Z",
+ "generatedAt": "2026-12-09T21:12:08Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -423,25 +423,6 @@
    "thumb": {
     "src": "media/6d5b454499549bc8.jpg",
     "w": 814,
-    "h": 1000
-   }
-  },
-  {
-   "id": "131cf1d22279",
-   "url": "https://www.trlibrary.com/tr/thanksgiving",
-   "host": "trlibrary.com",
-   "headline": "Thanksgiving with Theodore Roosevelt",
-   "blurb": "Theodore Roosevelt proclaimed eight Thanksgivings as President, fed newsboys like his father and spent one at his Badlands ranch.",
-   "publishAt": "2026-11-26T13:00:00Z",
-   "latestAt": "2026-11-26T13:00:00Z",
-   "channels": [
-    "TWITTER",
-    "FACEBOOKPAGE",
-    "LINKEDINCOMPANY"
-   ],
-   "thumb": {
-    "src": "media/9de85686abe15cdf.jpg",
-    "w": 833,
     "h": 1000
    }
   }
