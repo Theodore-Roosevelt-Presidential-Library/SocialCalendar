@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-09T21:11:02Z",
+ "generatedAt": "2026-12-10T00:31:40Z",
  "source": "hootsuite-rest-api",
  "window": {
-  "start": "2026-11-25T00:00:00Z",
-  "end": "2027-03-09T00:00:00Z"
+  "start": "2026-11-26T00:00:00Z",
+  "end": "2027-03-10T00:00:00Z"
  },
  "profiles": [
   {
@@ -79,150 +79,6 @@
  ],
  "tags": [],
  "posts": [
-  {
-   "id": "13123317067:138241752",
-   "profileId": "138241752",
-   "scheduledAt": "2026-11-25T13:00:00Z",
-   "state": "SENT",
-   "text": "Tomorrow is Thanksgiving. On Thanksgiving Day 1880, four weeks after his wedding, Theodore Roosevelt hosted dinner for New York's newsboys.\n\n\"Emlen and I gave the newsboys a big dinner; about a hundred came,\" he wrote in his diary on 25 November 1880. Emlen was his first cousin, William Emlen Roosevelt.\n\nThe dinner was his father's tradition. Theodore Roosevelt Sr. was a close friend of Charles Loring Brace, whose Children's Aid Society ran the Newsboys' Lodging House, where boys who sold papers on the street could get a cheap bed, a wash and a meal. In his Autobiography, Roosevelt recalled that on Thanksgiving or Christmas his father \"was always back in time to go to the dinner at the Newsboys' Lodging-House.\" \"At a very early age we children were taken with him and were required to help.\"\n\nHis father had died in February 1878. Now 22, a Columbia law student and newly married to Alice Hathaway Lee, Roosevelt kept the custom going. That evening the family sat down to its own Thanksgiving. \"We had a great family dinner in the evening,\" he wrote; \"Alice looked like a little Queen.\"\n\nYears later, Roosevelt noted that when he was president, the governor of Alaska, John Green Brady, was one of those former newsboys, sent west as a boy by Brace and by Roosevelt's father.\n\nShown here: \"Washing up\" in the newsboys' lodging house, about 1890, and a newsboy at the Duane Street lodging house, about 1888–89. Photographs by Jacob A. Riis, Library of Congress.\n\nhttps://www.trlibrary.com/tr/thanksgiving-timeline",
-   "media": [
-    {
-     "src": "media/381ae504a3606956.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    },
-    {
-     "src": "media/0c38e8791b2a24cc.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531341419148537856",
-   "sequence": null
-  },
-  {
-   "id": "13123317068:138236932",
-   "profileId": "138236932",
-   "scheduledAt": "2026-11-25T13:00:00Z",
-   "state": "SENT",
-   "text": "Tomorrow is Thanksgiving. On Thanksgiving Day 1880, four weeks after his wedding, Theodore Roosevelt hosted dinner for New York's newsboys.\n\n\"Emlen and I gave the newsboys a big dinner; about a hundred came,\" he wrote in his diary on 25 November 1880. Emlen was his first cousin, William Emlen Roosevelt.\n\nThe dinner was his father's tradition. Theodore Roosevelt Sr. was a close friend of Charles Loring Brace, whose Children's Aid Society ran the Newsboys' Lodging House, where boys who sold papers on the street could get a cheap bed, a wash and a meal. In his Autobiography, Roosevelt recalled that on Thanksgiving or Christmas his father \"was always back in time to go to the dinner at the Newsboys' Lodging-House.\" \"At a very early age we children were taken with him and were required to help.\"\n\nHis father had died in February 1878. Now 22, a Columbia law student and newly married to Alice Hathaway Lee, Roosevelt kept the custom going. That evening the family sat down to its own Thanksgiving. \"We had a great family dinner in the evening,\" he wrote; \"Alice looked like a little Queen.\"\n\nYears later, Roosevelt noted that when he was president, the governor of Alaska, John Green Brady, was one of those former newsboys, sent west as a boy by Brace and by Roosevelt's father.\n\nShown here: \"Washing up\" in the newsboys' lodging house, about 1890, and a newsboy at the Duane Street lodging house, about 1888–89. Photographs by Jacob A. Riis, Library of Congress.\n\nhttps://www.trlibrary.com/tr/thanksgiving-timeline",
-   "media": [
-    {
-     "src": "media/381ae504a3606956.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    },
-    {
-     "src": "media/0c38e8791b2a24cc.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://www.facebook.com/144035749389560/posts/1205450868475088",
-   "sequence": null
-  },
-  {
-   "id": "13123317118:140309778",
-   "profileId": "140309778",
-   "scheduledAt": "2026-11-25T13:00:00Z",
-   "state": "SENT",
-   "text": "#OTD Thanksgiving, 25 Nov 1880: \"Emlen and I gave the newsboys a big dinner; about a hundred came.\" Theodore Roosevelt, 22 and newly married, keeps his late father's custom of a holiday dinner for New York's newsboys.",
-   "media": [
-    {
-     "src": "media/c268baef446195b1.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    },
-    {
-     "src": "media/5cc3de74c97687c0.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://bsky.app/profile/trpl.bsky.social/post/3n357osvrdr2b",
-   "sequence": null
-  },
-  {
-   "id": "13123317154:138745276",
-   "profileId": "138745276",
-   "scheduledAt": "2026-11-25T13:00:00Z",
-   "state": "SENT",
-   "text": "#OTD Thanksgiving, 25 November 1880: \"Emlen and I gave the newsboys a big dinner; about a hundred came.\"\n\nTheodore Roosevelt, 22 and four weeks married, was keeping up his late father's custom of a holiday dinner for New York's newsboys. His father always went to the dinner at the Newsboys' Lodging-House. \"At a very early age we children were taken with him and were required to help,\" he wrote later.",
-   "media": [
-    {
-     "src": "media/1031837b2d861acf.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    },
-    {
-     "src": "media/1af8baeb75540144.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://www.threads.com/@trlibrary/post/DgKlrM8IJ6x",
-   "sequence": null
-  },
-  {
-   "id": "13123317199:138250117",
-   "profileId": "138250117",
-   "scheduledAt": "2026-11-25T13:00:00Z",
-   "state": "SENT",
-   "text": "#OTD Thanksgiving, 25 Nov 1880: \"Emlen and I gave the newsboys a big dinner; about a hundred came.\" Four weeks married and 22, Theodore Roosevelt keeps up his late father's holiday custom of a dinner for New York's newsboys.\n\nhttps://www.trlibrary.com/tr/thanksgiving-timeline",
-   "media": [
-    {
-     "src": "media/ef1ed055a5aeeee7.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    },
-    {
-     "src": "media/d5160b6b1c2a6d22.jpg",
-     "w": 1000,
-     "h": 799,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://x.com/783364650180104192/status/2125575354425159981",
-   "sequence": null
-  },
-  {
-   "id": "13123317241:138948229",
-   "profileId": "138948229",
-   "scheduledAt": "2026-11-25T13:00:00Z",
-   "state": "SENT",
-   "text": "Tomorrow is Thanksgiving. On Thanksgiving Day 1880, four weeks after his wedding, Theodore Roosevelt hosted dinner for New York's newsboys.\n\n\"Emlen and I gave the newsboys a big dinner; about a hundred came,\" he wrote in his diary on 25 November 1880. Emlen was his first cousin, William Emlen Roosevelt.\n\nThe dinner was his father's tradition. Theodore Roosevelt Sr. was a close friend of Charles Loring Brace, whose Children's Aid Society ran the Newsboys' Lodging House, where boys who sold papers on the street could get a cheap bed, a wash and a meal. In his Autobiography, Roosevelt recalled that on Thanksgiving or Christmas his father \"was always back in time to go to the dinner at the Newsboys' Lodging-House.\" \"At a very early age we children were taken with him and were required to help.\"\n\nHis father had died in February 1878. Now 22, a Columbia law student and newly married to Alice Hathaway Lee, Roosevelt kept the custom going. That evening the family sat down to its own Thanksgiving. \"We had a great family dinner in the evening,\" he wrote; \"Alice looked like a little Queen.\"\n\nYears later, Roosevelt noted that when he was president, the governor of Alaska, John Green Brady, was one of those former newsboys, sent west as a boy by Brace and by Roosevelt's father.\n\nShown here: \"Washing up\" in the newsboys' lodging house, about 1890, and a newsboy at the Duane Street lodging house, about 1888–89. Photographs by Jacob A. Riis, Library of Congress.\n\nLink in bio.\n\n#OTD #OnThisDay #TheodoreRoosevelt #Thanksgiving #NewYorkHistory #GildedAge",
-   "media": [
-    {
-     "src": "media/d0fa848c2a00c80a.jpg",
-     "w": 1000,
-     "h": 1000,
-     "kind": "image"
-    },
-    {
-     "src": "media/51a520e84c6d169b.jpg",
-     "w": 1000,
-     "h": 1000,
-     "kind": "image"
-    }
-   ],
-   "tags": [],
-   "postUrl": "https://www.instagram.com/p/DgKlqfKl1HZ/",
-   "sequence": null
-  },
   {
    "id": "13123328271:140309778",
    "profileId": "140309778",
