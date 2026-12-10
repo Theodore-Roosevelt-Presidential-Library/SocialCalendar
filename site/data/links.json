@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:15:45Z",
+ "generatedAt": "2026-12-10T21:13:12Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -23,6 +23,28 @@
     "src": "media/ffd28dba1acd93c4.jpg",
     "w": 800,
     "h": 1000
+   }
+  },
+  {
+   "id": "e5e2b45996cd",
+   "url": "https://www.trlibrary.com/holiday-2026",
+   "host": "trlibrary.com",
+   "headline": "Walk-ups welcome! The Branding Market opens tonight at 5 PM at the first Elkhorn Evening.",
+   "blurb": "Christmas at the Elkhorn takes its name from Theodore Roosevelt’s Badlands ranch, where winter meant making things by hand.",
+   "publishAt": "2026-11-29T19:00:00Z",
+   "latestAt": "2026-12-10T21:00:00Z",
+   "channels": [
+    "FACEBOOKPAGE",
+    "LINKEDINCOMPANY",
+    "INSTAGRAMBUSINESS",
+    "TWITTER",
+    "BLUESKY",
+    "THREADS"
+   ],
+   "thumb": {
+    "src": "media/99934d4f6a182a73.jpg",
+    "w": 1000,
+    "h": 666
    }
   },
   {
@@ -64,28 +86,6 @@
     "src": "media/5ef9e1a6e04c7ada.jpg",
     "w": 540,
     "h": 675
-   }
-  },
-  {
-   "id": "e5e2b45996cd",
-   "url": "https://www.trlibrary.com/holiday-2026",
-   "host": "trlibrary.com",
-   "headline": "Tomorrow night, the Library stays open late.",
-   "blurb": "Christmas at the Elkhorn takes its name from Theodore Roosevelt’s Badlands ranch, where winter meant making things by hand.",
-   "publishAt": "2026-11-29T19:00:00Z",
-   "latestAt": "2026-12-09T18:00:00Z",
-   "channels": [
-    "BLUESKY",
-    "INSTAGRAMBUSINESS",
-    "LINKEDINCOMPANY",
-    "FACEBOOKPAGE",
-    "THREADS",
-    "TWITTER"
-   ],
-   "thumb": {
-    "src": "media/fd4a9e6f6374da0a.jpg",
-    "w": 800,
-    "h": 1000
    }
   },
   {
