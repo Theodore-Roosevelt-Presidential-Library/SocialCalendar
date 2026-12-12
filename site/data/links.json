@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T21:23:39Z",
+ "generatedAt": "2026-12-12T22:24:07Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -34,17 +34,17 @@
    "publishAt": "2026-11-29T19:00:00Z",
    "latestAt": "2026-12-12T19:23:24Z",
    "channels": [
-    "TWITTER",
-    "INSTAGRAMBUSINESS",
     "THREADS",
-    "BLUESKY",
     "LINKEDINCOMPANY",
+    "TWITTER",
+    "BLUESKY",
+    "INSTAGRAMBUSINESS",
     "FACEBOOKPAGE"
    ],
    "thumb": {
-    "src": "media/7f601b6f7cf1c5ad.jpg",
-    "w": 540,
-    "h": 675
+    "src": "media/a130945f70f062db.jpg",
+    "w": 800,
+    "h": 1000
    }
   },
   {
