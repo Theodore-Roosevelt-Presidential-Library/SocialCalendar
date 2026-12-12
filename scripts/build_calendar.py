@@ -135,10 +135,27 @@ def links_media() -> set[str]:
     }
 
 
+def drafts_media() -> set[str]:
+    """Images drafts.json still needs.
+
+    Drafts are captured separately (build_drafts.py) because this job cannot
+    see them, so their pictures are not in calendar.json and would otherwise
+    be pruned on every run.
+    """
+    path = DATA_DIR / "drafts.json"
+    if not path.exists():
+        return set()
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return set()
+    return {m["src"] for p in data.get("posts", []) for m in p.get("media", []) if m.get("src")}
+
+
 def prune_media(referenced: set[str]) -> None:
     if not MEDIA_DIR.exists():
         return
-    keep = referenced | links_media()
+    keep = referenced | links_media() | drafts_media()
     removed = 0
     for path in MEDIA_DIR.iterdir():
         if path.is_file() and f"media/{path.name}" not in keep:

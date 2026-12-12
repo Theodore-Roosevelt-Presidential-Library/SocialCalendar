@@ -1,6 +1,7 @@
 /* Social Calendar - Theodore Roosevelt Presidential Library
-   Reads site/data/calendar.json (written twice daily by the GitHub Action)
-   and renders it as a month grid or an agenda, with per-network post previews. */
+   Reads site/data/calendar.json (written hourly by the GitHub Action) plus
+   site/data/drafts.json (Hootsuite drafts, captured separately because the
+   REST API cannot see them) and renders them as a month grid or an agenda, with per-network post previews. */
 
 (() => {
   'use strict';
@@ -399,6 +400,7 @@
     // it reads as "this story", not "this network".
     const edge = single ? leadInfo.color : 'var(--dark-forest)';
     const allSent = g.posts.every((p) => p.state === 'SENT');
+    const allDraft = g.posts.every((p) => p.state === 'DRAFT');
 
     const glyphs = g.posts.slice(0, 7).map((p) => {
       const prof = profileOf(p);
@@ -413,10 +415,11 @@
       ? truncate(lead.text || '', 140)
       : `${g.posts.length} channels · ${g.posts.map((p) => profileOf(p).name).join(', ')}\n\n` +
         truncate(lead.text || '', 140);
+    const titleFull = allDraft ? `DRAFT · not scheduled to send\n${title}` : title;
 
-    return `<button class="evt ${allSent ? 'is-sent' : ''} ${single ? '' : 'is-group'}"
-        style="border-left-color:${edge}" data-group="${esc(g.id)}"
-        title="${esc(title)}">
+    return `<button class="evt ${allSent ? 'is-sent' : ''} ${allDraft ? 'is-draft' : ''} ${single ? '' : 'is-group'}"
+        ${allDraft ? '' : `style="border-left-color:${edge}"`} data-group="${esc(g.id)}"
+        title="${esc(titleFull)}">
       ${single && src ? `<img class="thumb" src="${esc(src)}" alt="" loading="lazy">` : ''}
       <span class="t">${esc(fmtTime.format(new Date(g.time)).replace(':00', ''))}</span>
       <span class="nets">${glyphs}${overflow}</span>
@@ -460,7 +463,7 @@
           ${isToday ? '<div class="badge">Today</div>' : isTomorrow ? '<div class="badge">Tomorrow</div>' : ''}
         </div>
         <div class="agenda-posts">
-          ${list.map((p) => `<button class="post" data-post="${esc(p.id)}">${previewHTML(p)}</button>`).join('')}
+          ${list.map((p) => `<button class="post ${p.state === 'DRAFT' ? 'is-draft' : ''}" data-post="${esc(p.id)}">${previewHTML(p)}</button>`).join('')}
         </div>
       </section>`;
       void k;
@@ -599,6 +602,7 @@
     el('statusList').innerHTML = statuses.map((s) => {
       const n = posts.filter((x) => x.state === s).length;
       return `<button class="chip" data-status="${esc(s)}">
+        <span class="swatch s-${esc(s)}"></span>
         ${esc(STATUS_LABELS[s] || s)} <span class="n">${n}</span>
       </button>`;
     }).join('');
@@ -699,6 +703,33 @@
 
   // ------------------------------------------------------------------- boot
 
+  // Drafts live in their own file because the scheduled refresh cannot see
+  // them. Missing or broken drafts.json is never fatal - the schedule still
+  // renders. A draft is dropped once the same channel has a real post at the
+  // same minute (it has been scheduled since the capture), and once it falls
+  // before the calendar's own window.
+  async function mergeDrafts() {
+    try {
+      const resp = await fetch(`data/drafts.json?v=${Date.now()}`, { cache: 'no-store' });
+      if (!resp.ok) return null;
+      const d = await resp.json();
+      const taken = new Set(state.data.posts.map((p) => `${p.profileId}|${p.scheduledAt}`));
+      const start = state.data.window && state.data.window.start;
+      const known = new Set(state.data.profiles.map((p) => p.id));
+      const drafts = (d.posts || []).filter((p) =>
+        p.scheduledAt && known.has(p.profileId) &&
+        !taken.has(`${p.profileId}|${p.scheduledAt}`) &&
+        !(start && p.scheduledAt < start));
+      state.data.posts = state.data.posts.concat(drafts);
+      for (const p of drafts) for (const t of p.tags || []) {
+        if (!(state.data.tags || []).includes(t)) (state.data.tags = state.data.tags || []).push(t);
+      }
+      return d.generatedAt ? new Date(d.generatedAt) : null;
+    } catch {
+      return null;
+    }
+  }
+
   async function boot() {
     wire();
     try {
@@ -718,12 +749,15 @@
 
     state.data.posts = state.data.posts || [];
     state.data.profiles = state.data.profiles || [];
+    const draftsAt = await mergeDrafts();
 
     buildChips();
 
     const gen = state.data.generatedAt ? new Date(state.data.generatedAt) : null;
     el('freshness').textContent = gen
-      ? `Updated ${fmtDateTimeFull.format(gen)} · times shown in ${TZ}`
+      ? `Updated ${fmtDateTimeFull.format(gen)}` +
+        (draftsAt ? ` · drafts ${fmtDateTimeFull.format(draftsAt)}` : '') +
+        ` · times shown in ${TZ}`
       : `Times shown in ${TZ}`;
 
     // Land on the month with the nearest upcoming post, so an empty current

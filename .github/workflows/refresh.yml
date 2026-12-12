@@ -2,9 +2,9 @@ name: Refresh social calendar
 
 on:
   schedule:
-    # Runs every 3 hours at minute 0. GitHub's scheduler is
-    # best-effort and can run several minutes late under load.
-    - cron: '0 */3 * * *'
+    # Hourly at :17 - off the top of the hour, when GitHub's best-effort
+    # scheduler is busiest and most likely to run late or skip.
+    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       days_ahead:
@@ -25,6 +25,10 @@ on:
       # own snapshot commit cannot loop - but excluding the data it writes makes
       # that guarantee independent of that behaviour.
       - '!site/data/**'
+      # ...except drafts.json, which is pushed by the drafts capture (a human
+      # credential, not GITHUB_TOKEN). It has to trigger a build or the new
+      # drafts would wait for the next scheduled run to deploy.
+      - 'site/data/drafts.json'
 
 permissions:
   contents: write

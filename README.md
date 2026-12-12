@@ -22,7 +22,7 @@ text and metadata.
 
 ```
 Hootsuite REST API
-      │   (GitHub Actions, 6am + 6pm US Central)
+      │   (GitHub Actions, hourly at :17)
       ▼
 scripts/build_calendar.py
       │   writes site/data/calendar.json + downsized preview images
@@ -156,22 +156,30 @@ Until it is done, the workflow still deploys, it just serves whatever snapshot i
 committed. The current snapshot was captured through the Hootsuite MCP connector
 on 7 August 2026.
 
-## Known limitation: drafts
+## Drafts
 
-Hootsuite's public REST API has **no drafts endpoint**. `GET /v1/messages`
-returns scheduled, sent, and approval-queue messages only. Content that lives in
-Hootsuite as an unpublished draft — which is how a lot of TRPL's `#OTD` content
-is currently staged — will not appear once the automated refresh takes over.
+Hootsuite's public REST API has **no drafts endpoint** — `GET /v1/messages`
+returns scheduled, sent and approval-queue messages only — so the hourly
+Action cannot see drafts. They come in through a second path:
 
-Three ways forward, in rough order of effort:
+```
+Hootsuite MCP connector (list_drafts)
+      │   (Claude scheduled task, every 2 hours, 6am–10pm Mountain)
+      ▼
+scripts/build_drafts.py raw_page1.json [raw_page2.json ...]
+      │   writes site/data/drafts.json + preview images
+      ▼
+pushed to main  ──►  refresh.yml runs (drafts.json is a trigger path)  ──►  deploy
+```
 
-1. **Schedule instead of draft.** A scheduled post can still be edited or
-   deleted before it sends, and it shows up in the API immediately.
-2. **Ask Hootsuite** whether the Planner/drafts surface behind their MCP
-   connector is available as a documented, supported REST endpoint. If it is,
-   `scripts/hootsuite.py` is the only file that needs to change.
-3. **Re-run the MCP capture** periodically (`scripts/seed_from_mcp.py`) as a
-   manual top-up. Workable, but it is not automation.
+The page merges `drafts.json` over `calendar.json` at load time and shows
+drafts in **Gray Sky with a dashed edge**, labelled *Draft* — matching how
+Hootsuite's own Planner greys drafts out. A draft is hidden once the same
+channel has a real post at the same minute (it has been scheduled since the
+last capture). `build_calendar.py` keeps draft images when it prunes media.
+
+If the drafts capture stops running, the page still works; the footer shows
+when drafts were last captured, so stale drafts are visible as such.
 
 ## Access
 
