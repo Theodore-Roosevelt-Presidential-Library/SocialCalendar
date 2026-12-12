@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T19:21:49Z",
+ "generatedAt": "2026-12-12T19:25:57Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -23,6 +23,28 @@
     "src": "media/5d9ce6b1dfe9d564.jpg",
     "w": 801,
     "h": 1000
+   }
+  },
+  {
+   "id": "e5e2b45996cd",
+   "url": "https://www.trlibrary.com/holiday-2026",
+   "host": "trlibrary.com",
+   "headline": "Walk-ups welcome! The Branding Market opens tonight at 5 PM at the first Elkhorn Evening.",
+   "blurb": "Christmas at the Elkhorn takes its name from Theodore Roosevelt’s Badlands ranch, where winter meant making things by hand.",
+   "publishAt": "2026-11-29T19:00:00Z",
+   "latestAt": "2026-12-12T19:23:24Z",
+   "channels": [
+    "TWITTER",
+    "INSTAGRAMBUSINESS",
+    "THREADS",
+    "BLUESKY",
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE"
+   ],
+   "thumb": {
+    "src": "media/7f601b6f7cf1c5ad.jpg",
+    "w": 540,
+    "h": 675
    }
   },
   {
@@ -61,28 +83,6 @@
     "src": "media/ffd28dba1acd93c4.jpg",
     "w": 800,
     "h": 1000
-   }
-  },
-  {
-   "id": "e5e2b45996cd",
-   "url": "https://www.trlibrary.com/holiday-2026",
-   "host": "trlibrary.com",
-   "headline": "Walk-ups welcome! The Branding Market opens tonight at 5 PM at the first Elkhorn Evening.",
-   "blurb": "Christmas at the Elkhorn takes its name from Theodore Roosevelt’s Badlands ranch, where winter meant making things by hand.",
-   "publishAt": "2026-11-29T19:00:00Z",
-   "latestAt": "2026-12-10T21:00:00Z",
-   "channels": [
-    "FACEBOOKPAGE",
-    "LINKEDINCOMPANY",
-    "INSTAGRAMBUSINESS",
-    "TWITTER",
-    "BLUESKY",
-    "THREADS"
-   ],
-   "thumb": {
-    "src": "media/99934d4f6a182a73.jpg",
-    "w": 1000,
-    "h": 666
    }
   },
   {
