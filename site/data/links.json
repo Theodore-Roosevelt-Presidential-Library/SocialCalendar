@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-12T00:36:01Z",
+ "generatedAt": "2026-12-12T01:26:28Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "729cf69373bd",
+   "url": "https://www.trlibrary.com/tr/strenuous-life/athletics",
+   "host": "trlibrary.com",
+   "headline": "TR the Athlete: A Life of Physical Vigor",
+   "blurb": "A frail, asthmatic boy who remade himself through boxing, running, and relentless training into a man renowned for physical vigor and strength.",
+   "publishAt": "2026-12-13T13:00:00Z",
+   "latestAt": "2026-12-13T13:00:00Z",
+   "channels": [
+    "FACEBOOKPAGE",
+    "LINKEDINCOMPANY",
+    "TWITTER"
+   ],
+   "thumb": {
+    "src": "media/5d9ce6b1dfe9d564.jpg",
+    "w": 801,
+    "h": 1000
+   }
+  },
   {
    "id": "5080aedeaa58",
    "url": "https://www.trlibrary.com/tr/people/alice-lee",
