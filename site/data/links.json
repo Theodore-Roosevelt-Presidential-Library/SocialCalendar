@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-13T00:51:52Z",
+ "generatedAt": "2026-12-13T01:29:33Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "69fb2c8f76ed",
+   "url": "https://www.trlibrary.com/tr/people/alice-longworth",
+   "host": "trlibrary.com",
+   "headline": "Alice Roosevelt Longworth: Theodore Roosevelt's Daughter",
+   "blurb": "Meet Alice Roosevelt Longworth, Theodore Roosevelt’s eldest child: “Princess Alice” of the White House and a famously sharp wit in Washington.",
+   "publishAt": "2026-12-14T13:00:00Z",
+   "latestAt": "2026-12-14T13:00:00Z",
+   "channels": [
+    "FACEBOOKPAGE",
+    "LINKEDINCOMPANY",
+    "TWITTER"
+   ],
+   "thumb": {
+    "src": "media/c798c313aa6f81f5.jpg",
+    "w": 801,
+    "h": 1000
+   }
+  },
   {
    "id": "729cf69373bd",
    "url": "https://www.trlibrary.com/tr/strenuous-life/athletics",
