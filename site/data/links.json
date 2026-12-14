@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-14T00:51:05Z",
+ "generatedAt": "2026-12-14T01:31:33Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "a73bdfb98500",
+   "url": "https://www.trlibrary.com/tr/strenuous-life/explorer",
+   "host": "trlibrary.com",
+   "headline": "TR the Explorer: A Life of Discovery and Adventure",
+   "blurb": "Restless even after the presidency, Roosevelt led three great expeditions across Africa, South America, and the Middle East between 1909 and 1919.",
+   "publishAt": "2026-12-15T13:00:00Z",
+   "latestAt": "2026-12-15T13:00:00Z",
+   "channels": [
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE",
+    "TWITTER"
+   ],
+   "thumb": {
+    "src": "media/6e0b104787010eb7.jpg",
+    "w": 662,
+    "h": 826
+   }
+  },
   {
    "id": "69fb2c8f76ed",
    "url": "https://www.trlibrary.com/tr/people/alice-longworth",
