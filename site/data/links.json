@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T12:34:35Z",
+ "generatedAt": "2026-12-14T13:27:32Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
@@ -424,25 +424,6 @@
     "src": "media/1fcba89b581e3e0b.jpg",
     "w": 1000,
     "h": 563
-   }
-  },
-  {
-   "id": "ab50083443c3",
-   "url": "https://www.trlibrary.com/tr/homes-and-places/pine-knot",
-   "host": "trlibrary.com",
-   "headline": "Pine Knot: The Rustic Escape from Power",
-   "blurb": "In 1905, Edith bought Pine Knot, a plain rustic cabin in the Virginia foothills, as a quiet forest retreat where the president could escape…",
-   "publishAt": "2026-11-30T13:00:00Z",
-   "latestAt": "2026-11-30T13:00:00Z",
-   "channels": [
-    "LINKEDINCOMPANY",
-    "FACEBOOKPAGE",
-    "TWITTER"
-   ],
-   "thumb": {
-    "src": "media/15183ebe3a63d0b9.jpg",
-    "w": 800,
-    "h": 1000
    }
   }
  ]
