@@ -1,11 +1,30 @@
 {
- "generatedAt": "2026-12-15T00:47:18Z",
+ "generatedAt": "2026-12-15T01:28:39Z",
  "profile": {
   "name": "Theodore Roosevelt Presidential Library",
   "tagline": "Inspiring leadership, conservation, and courageous citizenship through the life and legacy of Theodore Roosevelt.",
   "home": "https://www.trlibrary.com"
  },
  "items": [
+  {
+   "id": "9da6d5848dbe",
+   "url": "https://www.trlibrary.com/tr/presidency/great-white-fleet",
+   "host": "trlibrary.com",
+   "headline": "The Great White Fleet: Roosevelt's Global Voyage",
+   "blurb": "Why Theodore Roosevelt sent sixteen white battleships on a 14-month, 43,000-mile voyage around the world, and what the trip showed other nations.",
+   "publishAt": "2026-12-16T13:00:00Z",
+   "latestAt": "2026-12-16T13:00:00Z",
+   "channels": [
+    "LINKEDINCOMPANY",
+    "FACEBOOKPAGE",
+    "TWITTER"
+   ],
+   "thumb": {
+    "src": "media/f4284b582f74ad75.jpg",
+    "w": 425,
+    "h": 391
+   }
+  },
   {
    "id": "a73bdfb98500",
    "url": "https://www.trlibrary.com/tr/strenuous-life/explorer",
